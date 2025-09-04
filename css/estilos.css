@@ -1,0 +1,100 @@
+.padre{
+    margin: 5px;
+    border: 5px;
+    border-style: solid;
+    border-color: black;
+    background-color: aqua;
+    padding: 10px;
+    display: flex;
+    height: 350px;
+
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.padre .caja{
+    background-color: rgb(23, 169, 179);
+    margin: 5px;
+    border: 5px;
+    border-style: solid;
+    border-color: black;
+    color: rgb(241, 234, 26);
+    font-size: 25px;
+    width: 200px;
+}
+
+.gato1{
+
+    width: 90px;
+    height: 90px;
+}
+*{margin: 10px;}
+.padre-grid{
+    margin: 5px;
+    border: 5px;
+    border-style: solid;
+    border-color: black;
+    height: 350px;
+    background-color: rgb(16, 100, 16);
+    padding: 10px;
+    font-size: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr ;
+    color: rgb(134, 134, 204);
+    
+}
+
+.padre-grid .A{
+    background-color: rgb(187, 255, 0);
+    grid-column: 1/5;
+    grid-row: 1/2;
+    display: grid;
+    text-align: center;
+}
+
+.padre-grid .B{
+    background-color: rgb(4, 7, 218);
+    grid-column: 1/2;
+    grid-row: 2/5;
+    display: grid;
+    text-align: center;
+}
+
+.padre-grid .C{
+    background-color: rgb(218, 23, 69);
+    grid-column: 2/3;
+    grid-row: 2/4;
+    display: grid;
+    text-align: center;
+
+}
+
+.padre-grid .D{
+    background-color: rgb(86, 80, 73);
+    grid-column: 3/5;
+    grid-row: 2/3;
+    display: grid;
+    text-align: center;
+
+}
+.padre-grid .E{
+    background-color: orange;
+    grid-column: 3/5;
+    grid-row: 3/4;
+    display: grid;
+    text-align: center;
+
+}
+.padre-grid .F{
+    background-color: rgb(64, 75, 53);
+    grid-column: 2/4;
+    display: grid;
+    text-align: center;
+
+}
+
+
+
